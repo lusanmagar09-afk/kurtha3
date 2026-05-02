@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lunara Clothing Store</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background: linear-gradient(45deg, #ff6f61, #ff9472);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Slider */
+.slider {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    animation: slide 16s infinite;
+}
+
+.slides img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+@keyframes slide {
+    0% {margin-left: 0;}
+    25% {margin-left: -100%;}
+    50% {margin-left: -200%;}
+    75% {margin-left: -300%;}
+    100% {margin-left: 0;}
+}
+
+/* Section */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Products */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+    transition: transform 0.3s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+/* 4 colors */
+.p1 { background: #ff6f61; }
+.p2 { background: #6a5acd; }
+.p3 { background: #20b2aa; }
+.p4 { background: #ffb347; }
+
+.product img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.price {
+    font-size: 18px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Lunara</h1>
+    <p>Trendy Short Kurtis for Girls | Affordable Student Fashion</p>
+</header>
+
+<!-- Slider -->
+<div class="slider">
+    <div class="slides">
+        <img src="https://images.unsplash.com/photo-1610030469668-1c76b6b65a5f">
+        <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf">
+        <img src="https://images.unsplash.com/photo-1593032465175-481ac7f401a0">
+        <img src="https://images.unsplash.com/photo-1620799139834-6b8f844d4a3d">
+    </div>
+</div>
+
+<!-- Products -->
+<div class="section">
+    <h2>Our Latest Collection</h2>
+    <p>Stylish short kurtis with modern trends at student-friendly prices!</p>
+
+    <div class="products">
+
+        <div class="product p1">
+            <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03">
+            <h3>Floral Trend Kurti</h3>
+            <p>Modern floral design, perfect for daily wear.</p>
+            <div class="price">Rs. 800</div>
+        </div>
+
+        <div class="product p2">
+            <img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65">
+            <h3>Casual Chic Kurti</h3>
+            <p>Simple and stylish for college days.</p>
+            <div class="price">Rs. 1200</div>
+        </div>
+
+        <div class="product p3">
+            <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990">
+            <h3>Ethnic Fusion Kurti</h3>
+            <p>Blend of tradition and modern fashion.</p>
+            <div class="price">Rs. 1500</div>
+        </div>
+
+        <div class="product p4">
+            <img src="https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8">
+            <h3>Party Wear Kurti</h3>
+            <p>Trendy look for special occasions.</p>
+            <div class="price">Rs. 2000</div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>Contact Us: 9861929569</p>
+    <p>&copy; 2026 Lunara Clothing Store</p>
+</footer>
+
+</body>
+</html>
